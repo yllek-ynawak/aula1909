@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pontos Turísticos do Paraná</title>
+</head>
+<body>
+<h1>Pontos Turísticos do Paraná</h1>
+<p>Alguns lugares famosos para visitar:</p>
+
+
+<h2>Curitiba</h2>
+<img src="https://via.placeholder.com/400x250?text=Jardim+Botanico" alt="Jardim Botânico de Curitiba" width="400">
+<p>Jardim Botânico</p>
+
+
+<h2>Foz do Iguaçu</h2>
+<img src="https://via.placeholder.com/400x250?text=Cataratas+do+Iguaçu" alt="Cataratas do Iguaçu" width="400">
+<p>Cataratas do Iguaçu</p>
+
+
+<h2>Londrina</h2>
+<img src="https://via.placeholder.com/400x250?text=Lago+Igapó" alt="Lago Igapó" width="400">
+<p>Lago Igapó</p>
+
+
+<h2>Maringá</h2>
+<img src="https://via.placeholder.com/400x250?text=Catedral+de+Maringá" alt="Catedral de Maringá" width="400">
+<p>Catedral de Maringá</p>
+</body>
+</html>
